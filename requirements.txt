@@ -1,0 +1,5 @@
+# Crawl4AI - Web Crawler with AI support
+crawl4ai
+
+# Browser automation for JavaScript rendering
+playwright
