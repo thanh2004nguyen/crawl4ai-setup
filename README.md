@@ -32,7 +32,9 @@ If Python is not installed or you need to upgrade, visit [python.org](https://ww
 
 ### Step 1: Create a Virtual Environment (Recommended)
 
-It's recommended to use a virtual environment to isolate Crawl4AI dependencies:
+**We strongly recommend using a virtual environment** to avoid conflicts with other Python libraries on your system. However, if you prefer, you can skip this step and install directly to your system.
+
+**Option A: Using Virtual Environment (Recommended)**
 
 **Windows:**
 ```bash
@@ -47,6 +49,10 @@ source venv/bin/activate
 ```
 
 You should see `(venv)` in your command prompt, indicating the virtual environment is active.
+
+**Option B: Install Directly to System**
+
+If you prefer to install directly to your system without a virtual environment, you can skip Step 1 and proceed to Step 2. Note that this may cause conflicts with other Python packages in the future.
 
 ### Step 2: Install Crawl4AI
 
